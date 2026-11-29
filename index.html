@@ -1,43 +1,138 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CV de Ferdaous Belcaid</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV de Ferdaous Belcaid, étudiante en développement des médias numériques</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header class="header">
-    <h1 class="header__name">Ferdaous Belcaid</h1>
-    <p class="header__title">Développeuse Web</p>
+<body class="cv">
+  <header class="cv__entete">
+    <img class="cv__photo" src="photo.jpg" alt="Portrait de Ferdaous Belcaid" width="128" height="128">
+    <hgroup class="cv__identite">
+      <h1 class="cv__nom">Ferdaous Belcaid</h1>
+      <p class="cv__titre">Étudiante en Développement des Médias Numériques</p>
+    </hgroup>
+    <ul class="cv__contact">
+      <li>Agadir, Maroc</li>
+      <li><a href="tel:+212656393124">+212 656-393124</a></li>
+      <li><a href="mailto:belcaidferdaous12@gmail.com">belcaidferdaous12@gmail.com</a></li>
+    </ul>
   </header>
 
-  <main>
-    <section class="section" aria-labelledby="profil">
-      <h2 id="profil">Profil</h2>
-      <p>Étudiante en Bachelor DMN, passionnée par le développement web.</p>
+  <main class="cv__contenu">
+    <section class="rubrique" aria-labelledby="profil">
+      <h2 id="profil" class="rubrique__titre">Profil</h2>
+      <p>Étudiante en Bachelor Développement des Médias Numériques à l’EST d’Oujda, titulaire d’un DUT en Génie Informatique. Bases solides en programmation (Java, Python, Kotlin), développement web (Java EE, PHP) et bases de données.</p>
+      <p>Certifiée en cybersécurité (Cisco), IA responsable (Google Cloud) et IA générative (Claude Academy). Je recherche un stage pour appliquer mes acquis et contribuer à des projets concrets.</p>
     </section>
 
-    <section class="section" aria-labelledby="formation">
-      <h2 id="formation">Formation</h2>
-      <article class="item">
-        <h3 class="item__title">Bachelor DMN</h3>
-        <p class="item__meta">2025 - 2028</p>
+    <section class="rubrique" aria-labelledby="formation">
+      <h2 id="formation" class="rubrique__titre">Formation</h2>
+
+      <article class="rubrique__item">
+        <h3 class="rubrique__item-titre">Bachelor, Développement des Médias Numériques</h3>
+        <p class="rubrique__meta">École Supérieure de Technologie d’Oujda</p>
+        <p class="rubrique__meta"><time datetime="2026-11">Nov 2026</time> – <time datetime="2027-06">Juin 2027</time></p>
+      </article>
+
+      <article class="rubrique__item">
+        <h3 class="rubrique__item-titre">Licence Ingénierie Informatique et Applications</h3>
+        <p class="rubrique__meta">Université Cadi Ayyad, Faculté des Sciences Appliquées, Safi</p>
+        <p class="rubrique__meta"><time datetime="2025-10">Oct 2025</time> – <time datetime="2026-05">Mai 2026</time></p>
+      </article>
+
+      <article class="rubrique__item">
+        <h3 class="rubrique__item-titre">DUT, Génie Informatique</h3>
+        <p class="rubrique__meta">École Supérieure de Technologie, Ibn Zohr, Guelmim</p>
+        <p class="rubrique__meta"><time datetime="2023">2023</time> – <time datetime="2025">2025</time></p>
+      </article>
+
+      <article class="rubrique__item">
+        <h3 class="rubrique__item-titre">Baccalauréat Sciences Physiques-Chimie</h3>
+        <p class="rubrique__meta">Lycée Al-Amaouiyin, Inchaden</p>
+        <p class="rubrique__meta"><time datetime="2023-06">Juin 2023</time></p>
       </article>
     </section>
 
-    <section class="section" aria-labelledby="competences">
-      <h2 id="competences">Compétences</h2>
-      <ul class="skills">
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>Git</li>
+    <section class="rubrique" aria-labelledby="experiences">
+      <h2 id="experiences" class="rubrique__titre">Expériences</h2>
+
+      <article class="rubrique__item">
+        <h3 class="rubrique__item-titre">Stagiaire en développement web</h3>
+        <p class="rubrique__meta">Media Télécom, Agadir</p>
+        <p class="rubrique__meta"><time datetime="2026-07">Juil 2026</time> – <time datetime="2026-08">Août 2026</time></p>
+        <p>Développement et déploiement d’une application web de gestion commerciale en Java EE.</p>
+      </article>
+
+      <article class="rubrique__item">
+        <h3 class="rubrique__item-titre">Stagiaire en infrastructures</h3>
+        <p class="rubrique__meta">AZURA GROUPE, Tinmanssor</p>
+        <p class="rubrique__meta"><time datetime="2025-04">Avr 2025</time> – <time datetime="2025-06">Juin 2025</time></p>
+        <p>Mise en place d’une solution de supervision avec Centreon et création d’une application web.</p>
+      </article>
+
+      <article class="rubrique__item">
+        <h3 class="rubrique__item-titre">Stagiaire en développement web</h3>
+        <p class="rubrique__meta">VALA BLEU, Agadir</p>
+        <p class="rubrique__meta"><time datetime="2024-06">Juin 2024</time> – <time datetime="2024-07">Juil 2024</time></p>
+        <p>Création d’un site web avec WordPress.</p>
+      </article>
+    </section>
+
+    <section class="rubrique" aria-labelledby="projets">
+      <h2 id="projets" class="rubrique__titre">Projets académiques</h2>
+
+      <article class="rubrique__item">
+        <h3 class="rubrique__item-titre">ColocShare, application de gestion de colocation</h3>
+        <p class="rubrique__meta"><time datetime="2026-05">Mai 2026</time> – <time datetime="2026-06">Juin 2026</time> · Kotlin, Android</p>
+      </article>
+
+      <article class="rubrique__item">
+        <h3 class="rubrique__item-titre">DarRiad, application web de réservation de riads</h3>
+        <p class="rubrique__meta"><time datetime="2026-04">Avr 2026</time> – <time datetime="2026-06">Juin 2026</time> · Java EE</p>
+      </article>
+
+      <article class="rubrique__item">
+        <h3 class="rubrique__item-titre">Plateforme de crowdfunding</h3>
+        <p class="rubrique__meta"><time datetime="2025-11">Nov 2025</time> – <time datetime="2025-12">Déc 2025</time></p>
+      </article>
+    </section>
+
+    <section class="rubrique" aria-labelledby="competences">
+      <h2 id="competences" class="rubrique__titre">Compétences</h2>
+      <ul class="competences__liste">
+        <li class="competences__item">Java</li>
+        <li class="competences__item">Python</li>
+        <li class="competences__item">Kotlin</li>
+        <li class="competences__item">PHP</li>
+        <li class="competences__item">C</li>
+        <li class="competences__item">HTML</li>
+        <li class="competences__item">CSS</li>
+        <li class="competences__item">Java EE</li>
+        <li class="competences__item">WordPress</li>
+        <li class="competences__item">SQL</li>
+        <li class="competences__item">MySQL</li>
+        <li class="competences__item">Linux</li>
+        <li class="competences__item">Centreon</li>
+        <li class="competences__item">UML</li>
+        <li class="competences__item">Git</li>
+      </ul>
+    </section>
+
+    <section class="rubrique" aria-labelledby="langues">
+      <h2 id="langues" class="rubrique__titre">Langues</h2>
+      <ul class="langues__liste">
+        <li>Arabe : langue maternelle</li>
+        <li>Français : courant</li>
+        <li>Anglais : intermédiaire</li>
       </ul>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>Tél : 06 00 00 00 00 · Adresse : 1 rue Exemple, Ville</p>
+  <footer class="cv__pied">
+    <a href="https://github.com/belcaidferdaous12-ai">GitHub</a>
+    <a href="https://www.linkedin.com/in/Ferdaous-BELCAID">LinkedIn</a>
   </footer>
 </body>
 </html>
