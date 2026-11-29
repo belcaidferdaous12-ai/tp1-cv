@@ -5,40 +5,41 @@
 }
 
 :root {
-    --primary-color: #2563eb;
-    --background-color: #f3f4f6;
+    --primary-color: #4b5563;
+    --background-color: #f5f5f5;
     --text-color: #222222;
 
-    --space-sm: 0.5rem;
-    --space-md: 1rem;
-    --space-lg: 2rem;
+    --space-small: 0.5rem;
+    --space-medium: 1rem;
+    --space-large: 2rem;
 
-    --radius: 0.75rem;
+    --radius: 0.5rem;
 }
 
 body {
     margin: 0;
+    padding: var(--space-large);
+    max-width: 70rem;
+    margin-inline: auto;
+
     font-family: Arial, sans-serif;
     line-height: 1.6;
-    color: var(--text-color);
+
     background-color: var(--background-color);
-    max-width: 70rem;
-    padding: var(--space-lg);
-    margin-inline: auto;
+    color: var(--text-color);
 }
 
 .cv__header {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: var(--space-md);
+    gap: var(--space-medium);
     text-align: center;
-    margin-bottom: var(--space-lg);
+    margin-bottom: var(--space-large);
 }
 
 .cv__photo {
     width: 150px;
-    border-radius: 50%;
 }
 
 .cv__contacts {
@@ -48,8 +49,8 @@ body {
 
 .cv__section {
     background-color: white;
-    margin-bottom: var(--space-md);
-    padding: var(--space-md);
+    padding: var(--space-medium);
+    margin-bottom: var(--space-medium);
     border-radius: var(--radius);
 }
 
@@ -58,33 +59,32 @@ body {
 }
 
 .competences {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-sm);
     list-style: none;
     padding: 0;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-small);
 }
 
 .competences__item {
-    background-color: var(--primary-color);
-    color: white;
     padding: 0.5rem 1rem;
+    border: 1px solid var(--primary-color);
     border-radius: var(--radius);
 }
 
 .cv__footer {
     text-align: center;
-    margin-top: var(--space-lg);
+    margin-top: var(--space-large);
 }
 
 a {
     color: var(--primary-color);
-    text-decoration: none;
 }
 
 a:focus-visible {
     outline: 3px solid orange;
-    outline-offset: 3px;
+    outline-offset: 2px;
 }
 
 @media (min-width: 768px) {
@@ -98,6 +98,6 @@ a:focus-visible {
     .cv__content {
         display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: var(--space-md);
+        gap: var(--space-medium);
     }
 }
