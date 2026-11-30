@@ -8,6 +8,9 @@
   --couleur-texte: #1f2430;
   --couleur-discrete: #5f6368;
   --couleur-claire: #ffffff;
+  --couleur-bureau: #d1d5db;
+  --couleur-noir: #000000;
+  --ombre: 0 0 1rem rgb(0 0 0 / 30%);
   --espace: 1rem;
   --espace-grand: 2rem;
   --arrondi: 0.5rem;
@@ -25,7 +28,8 @@ a {
   color: inherit;
 }
 
-a:focus-visible {
+a:focus-visible,
+.theme-button:focus-visible {
   outline: 3px solid var(--couleur-principale);
   outline-offset: 3px;
 }
@@ -144,8 +148,48 @@ a:focus-visible {
   outline-color: var(--couleur-claire);
 }
 
-/* Tablette et ordinateur : deux colonnes */
+/* Bouton thème */
+.theme-button {
+  display: block;
+  margin: 1rem auto;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: var(--arrondi);
+  background: var(--couleur-principale);
+  color: var(--couleur-claire);
+  cursor: pointer;
+}
+
+.theme-button:hover {
+  opacity: 0.9;
+}
+
+/* Mode sombre */
+.dark-theme {
+  --couleur-principale: #e6d3a3;
+  --couleur-fond: #121212;
+  --couleur-texte: #ffffff;
+  --couleur-discrete: #d1d5db;
+  --couleur-claire: #1f2937;
+}
+
+.dark-theme .competences__item {
+  color: var(--couleur-fond);
+}
+
+/* Tablette et ordinateur : feuille A4, deux colonnes */
 @media (min-width: 768px) {
+  html {
+    background: var(--couleur-bureau);
+  }
+
+  .cv {
+    width: 210mm;
+    min-height: 297mm;
+    margin: var(--espace-grand) auto;
+    box-shadow: var(--ombre);
+  }
+
   .cv__entete {
     padding: var(--espace-grand);
   }
@@ -156,46 +200,48 @@ a:focus-visible {
   }
 
   .cv__contenu {
+    max-width: none;
     grid-template-columns: 1fr 1fr;
   }
 }
-/* Bouton thème */
 
-.theme-button {
-  display: block;
-  margin: 1rem auto;
-  padding: 0.75rem 1rem;
-  border: none;
-  border-radius: var(--arrondi);
-  background: var(--couleur-principale);
-  color: white;
-  cursor: pointer;
-}
-
-.theme-button:hover {
-  opacity: 0.9;
-}
-
-/* Mode sombre */
-
-.dark-theme {
-  --couleur-principale: #e6d3a3;
-  --couleur-fond: #121212;
-  --couleur-texte: #ffffff;
-  --couleur-discrete: #d1d5db;
-  --couleur-claire: #1f2937;
-}
-
-.dark-theme .competences__item {
-  background: #e6d3a3;
-  color: #121212;
+/* Impression : A4 propre, toujours en thème clair */
+@page {
+  size: A4;
+  margin: 0;
 }
 
 @media print {
+  html {
+    background: var(--couleur-claire);
+  }
 
-  body {
-    background: white;
-    color: black;
+  .cv,
+  .dark-theme {
+    --couleur-principale: #4b5e2a;
+    --couleur-fond: #ffffff;
+    --couleur-texte: #000000;
+    --couleur-discrete: #5f6368;
+    --couleur-claire: #ffffff;
+  }
+
+  .cv {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0;
+    box-shadow: none;
+    font-size: 0.85rem;
+  }
+
+  .cv__contenu {
+    max-width: none;
+    padding: var(--espace);
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .rubrique {
+    break-inside: avoid;
+    padding: var(--espace);
   }
 
   .theme-button {
@@ -203,8 +249,7 @@ a:focus-visible {
   }
 
   .cv__pied {
-    background: white;
-    color: black;
+    background: var(--couleur-claire);
+    color: var(--couleur-noir);
   }
-
 }
